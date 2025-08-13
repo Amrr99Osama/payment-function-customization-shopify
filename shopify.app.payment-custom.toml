@@ -1,0 +1,23 @@
+# Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
+
+client_id = "2c0e7ce8b9dafa5b43c1f9751c7eabfe"
+name = "payment-custom"
+handle = "payment-custom-19"
+application_url = "https://unidukan-uat.myshopify.com/"
+embedded = true
+
+[webhooks]
+api_version = "2025-07"
+
+[access_scopes]
+# Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
+scopes = "read_payment_customizations,write_payment_customizations,write_products"
+
+[auth]
+redirect_urls = [ "https://unidukan-uat.myshopify.com/api/auth" ]
+
+[pos]
+embedded = false
+
+[build]
+include_config_on_deploy = true
