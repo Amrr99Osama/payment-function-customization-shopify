@@ -14,12 +14,22 @@ database.sqlite
 .env
 .env.*
 
+<<<<<<< HEAD
 package-lock.json
 yarn.lock
 pnpm-lock.yaml
+=======
+
+
+
+>>>>>>> 76211d0 (adding fully customized function)
 
 /extensions/*/dist
 
 # Ignore shopify files created during app dev
 .shopify/*
+<<<<<<< HEAD
 .shopify.lock
+=======
+.shopify.lock
+>>>>>>> 76211d0 (adding fully customized function)

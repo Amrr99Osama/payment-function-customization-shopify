@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "app",
+=======
+  "name": "payment-rules",
+>>>>>>> 76211d0 (adding fully customized function)
   "private": true,
   "scripts": {
     "build": "remix vite:build",
@@ -53,11 +57,17 @@
     "typescript": "^5.2.2",
     "vite": "^6.2.2"
   },
+<<<<<<< HEAD
   "workspaces": {
     "packages": [
       "extensions/*"
     ]
   },
+=======
+  "workspaces": [
+    "extensions/*"
+  ],
+>>>>>>> 76211d0 (adding fully customized function)
   "trustedDependencies": [
     "@shopify/plugin-cloudflare"
   ],
@@ -74,5 +84,11 @@
     "@graphql-codegen/typescript-operations": "4.5.0",
     "minimatch": "9.0.5",
     "vite": "^6.2.2"
+<<<<<<< HEAD
   }
 }
+=======
+  },
+  "author": "Amr.Osama"
+}
+>>>>>>> 76211d0 (adding fully customized function)

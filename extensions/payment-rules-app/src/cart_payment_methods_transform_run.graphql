@@ -1,0 +1,24 @@
+query CartPaymentMethodsTransformRunInput {
+  cart {
+    buyerIdentity {
+      email
+      customer {
+        email
+      }
+    }
+    deliveryGroups {
+      deliveryAddress {
+        provinceCode
+      }
+    }
+  }
+  paymentMethods {
+    id
+    name
+  }
+  paymentCustomization {
+    metafield(namespace: "$app:payment-customization", key: "configuration") {
+      jsonValue
+    }
+  }
+}
