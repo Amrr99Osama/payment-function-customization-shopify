@@ -1,24 +1,11 @@
 # Learn more about configuring your app at https://shopify.dev/docs/apps/tools/cli/configuration
 
-<<<<<<< HEAD
 client_id = "5a7d6706ca3c15fde06749eb1a81ab13"
 organization_id = "28639194"
 name = "Payment-customization-flow"
 application_url = "https://example.com"
 embedded = true
 
-=======
-client_id = "cb9aacd424d2d636075a1090a910b2f9"
-name = "payment-rules"
-handle = "payment-rules-3"
-application_url = "https://editorials-deals-cosmetics-wage.trycloudflare.com"
-embedded = true
-
-[build]
-include_config_on_deploy = true
-automatically_update_urls_on_dev = true
-
->>>>>>> 76211d0 (adding fully customized function)
 [webhooks]
 api_version = "2025-07"
 
@@ -32,7 +19,6 @@ api_version = "2025-07"
 
 [access_scopes]
 # Learn more at https://shopify.dev/docs/apps/tools/cli/configuration#access_scopes
-<<<<<<< HEAD
 scopes = "write_products, write_payment_customizations,read_payment_customizations"
 
 [auth]
@@ -40,12 +26,3 @@ redirect_urls = [ "https://example.com/api/auth" ]
 
 [build]
 automatically_update_urls_on_dev = true
-=======
-scopes = "write_products, read_payment_customizations, write_payment_customizations, read_customers, read_orders, read_products" 
-
-[auth]
-redirect_urls = ["https://editorials-deals-cosmetics-wage.trycloudflare.com/auth/callback", "https://editorials-deals-cosmetics-wage.trycloudflare.com/auth/shopify/callback", "https://editorials-deals-cosmetics-wage.trycloudflare.com/api/auth/callback"]
-
-[pos]
-embedded = false
->>>>>>> 76211d0 (adding fully customized function)
